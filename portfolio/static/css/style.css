@@ -1,0 +1,457 @@
+body{
+ background-color: #1e1e2e;}
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+}
+#navbar {
+    line-height: 4.5rem;
+    position:relative;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    border-bottom: .5px solid #ffffff52;
+    border-width :80%;
+    margin-bottom: 1rem;
+    
+}
+.home-leftt{
+    margin-left: 100px;
+    margin-top: 80px;
+
+}
+
+.home-content h6{
+    color:rgb(218, 51, 106);
+    font-size: 70px;
+}
+.home-content h4{
+    color:rgb(218, 51, 106);
+    font-size: 70px;
+}
+.home-content h1{
+    color:white;
+    font-size: 66px;
+
+}
+.home-content h2{
+    color:white;
+    font-size: 66px;
+
+}
+.home-leftt  .btn-popinss{
+font-size: 16px;   
+color:rgb(218, 51, 106);
+border-color: rgb(218, 51, 106);
+border-radius: 10px;
+padding: 4px;
+background:#1e1e2e;
+}
+.home-leftt .pink{
+font-size: 16px;   
+color:#1e1e2e;
+border-color: rgb(218, 51, 106);
+border-radius: 10px;
+padding: 4px;
+background:rgb(218, 51, 106);
+}
+
+.flex a{
+    text-decoration: none;
+    color: white;
+    
+}
+
+.flex{
+    display: flex;
+    color: white;
+    
+}
+.left-nav{
+    margin-left: 40px;
+    margin-top: 8px;
+    color: white;
+    font-size: 22px;
+}
+.right-nav{
+    margin-left: 130px;
+    margin-top: 8px;
+    
+}
+#navbar ul {
+    list-style: none;
+    
+}
+
+#navbar ul li {
+    margin: 0px 1rem;
+}
+#navbar ul {
+    list-style: none;
+}
+
+#navbar ul li {
+    margin: 0px 1rem;
+}
+
+#navbar ul li a {
+    text-decoration: none;
+    padding: 0.5rem 0.9rem;
+}
+.right-nav .flex li{
+    color: white;
+}
+
+#about{
+  padding: 60px 20px;
+ background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  font-family: 'poppins',sans-serif;
+}
+#about .center{
+    text-align: center;
+    color: white;
+    font-size: 36px;
+    margin-top: 2px;
+    margin-bottom: 15px;
+}
+#about h1{
+    font-weight: bolder;
+    font-size: 40px;
+    text-align: center;
+}
+.about-content h1{
+  font-size: 26px;
+  color: #00cec9;
+  margin-bottom: 15px;
+}
+.about-right{
+    padding:20px;
+    padding-right: 40px;
+    margin-left: 50px;
+    margin-top: 1px;
+}
+ .about-content p{
+    font-size: 18px;
+    line-height: 1.8;
+    color: #f1f1f1;
+} 
+ .about-content{
+  max-width: 900px;
+  margin-top: 5px;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 15px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+ }
+#about #hireme .pink{
+margin-top: 5px;
+font-size: 16px;   
+color:rgb(218, 51, 106);
+border: 2px solid (218, 51, 106);
+background: transparent;
+transition: 0.3s;
+cursor: pointer;
+border-radius: 10px;
+padding: 10px 25px;
+}
+#about #hireme .pink:hover{
+  background-color:rgb(218, 51, 106); 
+  color: white;
+  transform: scale(1.05);
+
+}
+#skills {
+  width: 80%;
+  margin: auto;
+  padding: 40px 0;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  margin-top: 15px;
+}
+
+#skills h2 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: white;
+  font-size: 30px;
+}
+
+.skill-box {
+  margin-bottom: 25px;
+}
+
+.title {
+  display: block;
+  font-weight: 500;
+  font-size: 17px;
+  margin-bottom: 6px;
+  color: white;
+}
+
+.skill-bar {
+  height: 14px;
+  background: #d1d1d1;
+  border-radius: 50px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+  margin-top: 6px;
+}
+
+.skill-per {
+  display: block;
+  height: 100%;
+  border-radius: 50px;
+  position: relative;
+  animation: fillBar 2s ease-in-out forwards;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.2);
+}
+
+.tooltip {
+  position: absolute;
+  right: 5px;
+  top: -28px;
+  background: #00ffe0;
+  padding: 4px 8px;
+  font-size: 12px;
+  border-radius: 5px;
+  color: black;
+  font-weight: bold;
+  opacity: 0;
+  transition:opacity 0.3s ease,transform 0.3s ease;
+  transform: translateY(10px);
+}
+.skill-per:hover .tooltip{
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Skill Specific Widths & Colors */
+.skill-per.html {
+  background: #b77152;
+  width: 0;
+  animation: fillBarHTML 2s forwards;
+}
+.skill-per.css {
+  background: #546794;
+  width: 0;
+  animation: fillBarCSS 2s forwards;
+}
+.skill-per.javascript {
+  background: #c1b462;
+  color: black;
+  width: 0;
+  animation: fillBarJS 2s forwards;
+}
+.skill-per.python {
+  background: #ca4256;
+  width: 0;
+  animation: fillBarPython 2s forwards;
+}
+.skill-per.django {
+  background: #218333;
+  width: 0;
+  animation: fillBarDjango 2s forwards;
+}
+
+/* Individual Animations for Each Bar */
+@keyframes fillBarHTML {
+  to { width: 90%; }
+}
+@keyframes fillBarCSS {
+  to { width: 60%; }
+}
+@keyframes fillBarJS {
+  to { width: 75%; }
+}
+@keyframes fillBarPython {
+  to { width: 85%; }
+}
+@keyframes fillBarDjango {
+  to { width: 70%; }
+}
+.skill-box {
+  margin-bottom: 25px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-box:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 20px rgba(0, 255, 224, 0.2);
+}
+
+.skill-per:hover {
+  filter: brightness(1.15);
+  transition: filter 0.3s ease;
+}
+
+.tooltip {
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.skill-per:hover .tooltip {
+  transform: scale(1.1);
+  background: #00e0ff;
+}
+
+#projects .H{
+
+  color: white;
+  font-size:35px ;
+  text-align: center;
+ 
+
+}
+#projects{
+  justify-content: space-evenly;
+  
+}
+
+.N{
+  width: 300px;
+  height:350px;
+  background: linear-gradient(to right, #0a1519, #193037, #264755);
+  border-radius: 70px;
+  border-color: #fff;
+  position:absolute;
+  justify-content: center;
+  padding: 40px;
+  margin-left: 100px;
+  margin-top: 30px;
+}
+.C{
+  width: 300px;
+  height:350px;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  border-radius: 70px;
+  border-color: #fff;
+  position:absolute;
+  justify-content: center;
+  padding: 40px;
+  margin-left: 600px;
+  margin-top: 30px;
+}
+ /* #Contact{
+  margin-top: 440px;
+}
+.Q{
+color: white;
+font-size: 35px;
+text-align: center;
+} */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+} 
+
+/* Section Styling */
+#Contact {
+  margin-top: 440px;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Heading */
+.Q {
+  
+    color: white;
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Contact Form Container */
+.hero-form {
+    background-color: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 30px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Input & Textarea Fields */
+.hero-form input,
+.hero-form textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+    outline: none;
+}
+
+.hero-form input::placeholder,
+.hero-form textarea::placeholder {
+    color: #ddd;
+}
+
+/* Submit Button */
+.hero-form button {
+    width: 100%;
+    padding: 12px;
+    background-color: #00cec9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.hero-form button:hover {
+    background-color: #0984e3;
+}
+.C:hover{
+    transform: scale(1.02); /* thoda zoom effect */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3); /* aur bada shadow */
+    transition: all 0.3s ease; /* smooth transition */
+}
+.N:hover{
+    transform: scale(1.02); /* thoda zoom effect */
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3); /* aur bada shadow */
+    transition: all 0.3s ease; /* smooth transition */
+}
+footer {
+  background: linear-gradient(to right, #0f2027, #203a43, #254c5d);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.footer-icons {
+  margin-bottom: 10px;
+}
+
+.footer-icons a {
+  color: white;
+  font-size: 25px;
+  margin: 0 15px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.footer-icons a:hover {
+  color: #00ffe0;
+  transform: scale(1.2);
+}
+
+.footer-text {
+  font-size: 14px;
+  opacity: 0.8;
+}
